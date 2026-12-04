@@ -1,0 +1,12 @@
+[
+  {"name": "Maria Lopez",   "age": 22, "city": "Tegucigalpa",    "vip": true,  "salary": 15000, "phone": "9999-1111"},
+  {"name": "Carlos Reyes",  "age": 17, "city": "San Pedro Sula", "vip": false, "salary": 0,     "phone": null},
+  {"name": "Ana Martinez",  "age": 30, "city": "Tegucigalpa",    "vip": false, "salary": 22000, "phone": "9999-2222"},
+  {"name": "Marco Diaz",    "age": 45, "city": "La Ceiba",       "vip": true,  "salary": 35000, "phone": null},
+  {"name": "Lucia Gomez",   "age": 19, "city": "San Pedro Sula", "vip": false, "salary": 12000, "phone": "9999-3333"},
+  {"name": "Pedro Castro",  "age": 28, "city": "Tegucigalpa",    "vip": true,  "salary": 18000, "phone": "9999-4444"},
+  {"name": "Marta Flores",  "age": 16, "city": "La Ceiba",       "vip": false, "salary": 0,     "phone": null},
+  {"name": "Jorge Mejia",   "age": 52, "city": "Tegucigalpa",    "vip": false, "salary": 40000, "phone": "9999-5555"},
+  {"name": "Sofia Nunez",   "age": 25, "city": "Choloma",        "vip": false, "salary": 14000, "phone": "9999-6666"},
+  {"name": "Luis Andino",   "age": 33, "city": "Choloma",        "vip": true,  "salary": 26000, "phone": null}
+]
